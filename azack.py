@@ -1,1 +1,1 @@
-print("azack_azack")
+print("azack")
